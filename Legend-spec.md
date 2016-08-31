@@ -5,7 +5,7 @@ In layer config you can include `layer_config`:
 // basic
 {
   "type": "basic",
-  "items": [{"name": "name", "value": "1", "color": "#ff0000"}],
+  "items": [{"name": "name", "color": "#ff0000"}],
   "unit": "m."
 }
 
@@ -19,7 +19,7 @@ In layer config you can include `layer_config`:
 // gradient
 {
   "type": "gradient",
-  "items": [{"name": "name", "value": "1", "color": "#ff0000", "lineType": "dash"}],
+  "items": [{"name": "name", "value": "1", "color": "#ff0000"}],
   "unit": "m."
 }
 
