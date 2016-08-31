@@ -5,7 +5,7 @@ In layer config you can include `layer_config`:
 // basic
 {
   "type": "basic",
-  "items": [{"name": "name", "color": "#ff0000"}],
+  "items": [{"name": "name", "color": "#ff0000", "icon": "URL"}],
   "unit": "m."
 }
 
