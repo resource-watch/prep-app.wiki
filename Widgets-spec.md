@@ -1,3 +1,4 @@
+```(json)
 // Embed
 {
   "type": "embed",
@@ -12,3 +13,5 @@
 
 // Chart
 https://github.com/vega/vega/wiki
+
+```
